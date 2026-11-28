@@ -1,0 +1,31 @@
+Removed Pin From Net: NetName=SUPPLY Pin=C5-1
+Removed Pin From Net: NetName=VCC Pin=D7-1
+Change Component Comment : Designator=R69 Old Comment=DNI New Comment=0R
+Change Component Comment : Designator=R66 Old Comment=DNI New Comment=0R
+Change Component Comment : Designator=R8 Old Comment=DNI New Comment=3K57
+Change Component Comment : Designator=C5 Old Comment=DNI New Comment=22U/35V
+Change Component Comment : Designator=H1 Old Comment=DNI New Comment=H1X3
+Change Component Comment : Designator=P1 Old Comment=DNI New Comment=H2X5 RA
+Change Component Comment : Designator=P4 Old Comment=DNI New Comment=PAN200
+Added Component: Designator=R70(0805)
+Added Component: Designator=R71(0805)
+Added Component: Designator=R72(0805)
+Added Component: Designator=REG1(SOT-89-3)
+Added Pin To Net: NetName=VCC Pin=R70-2
+Added Pin To Net: NetName=VCC Pin=R71-1
+Added Pin To Net: NetName=GND Pin=R72-2
+Added Pin To Net: NetName=VCC Pin=REG1-2
+Added Pin To Net: NetName=VCC Pin=REG1-2
+Added Pin To Net: NetName=NetC5_1 Pin=C5-1
+Added Pin To Net: NetName=NetC5_1 Pin=D7-1
+Added Pin To Net: NetName=NetC5_1 Pin=R70-1
+Added Pin To Net: NetName=NetC5_1 Pin=REG1-3
+Added Net: Name=NetC5_1
+Added Pin To Net: NetName=NetR71_2 Pin=R71-2
+Added Pin To Net: NetName=NetR71_2 Pin=R72-1
+Added Pin To Net: NetName=NetR71_2 Pin=REG1-1
+Added Net: Name=NetR71_2
+Added Member To Class: ClassName=PPM_DRIVER Member=Component R70 0R
+Added Member To Class: ClassName=PPM_DRIVER Member=Component R71 DNI
+Added Member To Class: ClassName=PPM_DRIVER Member=Component R72 DNI
+Added Member To Class: ClassName=PPM_DRIVER Member=Component REG1 LM317L
