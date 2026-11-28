@@ -14,14 +14,23 @@ Ward-Beck Systems sub-assembly SA14-060. A circuit-board assembly used inside mo
 
 - `14-060 - AP94005`
 
-## Drawings (in the module and console repos)
+## Variants
 
-- [1992 - M433 - 14-060-02-001 - AMPLIFIER ASSEMBLY SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/METER/M433/1992%20-%20M433%20-%2014-060-02-001%20-%20AMPLIFIER%20ASSEMBLY%20SCHEMATIC.jpg)
-- [1992 - M433 - 14-060-06-001 - AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/METER/M433/1992%20-%20M433%20-%2014-060-06-001%20-%20AMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg)
-- [19xx - 14-060-02-001.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/METER/M433/19xx%20-%2014-060-02-001.jpg)
-- [19xx - 14-060-02-001 - SA14-060 PPM AMPLIFIER ASSEMBLY SCHEMATIC - ISS 7 (2).jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-060-02-001%20-%20SA14-060%20PPM%20AMPLIFIER%20ASSEMBLY%20SCHEMATIC%20-%20ISS%207%20%282%29.jpg)
-- [19xx - 14-060-02-001 - SA14-060 PPM AMPLIFIER ASSEMBLY SCHEMATIC - ISS 7.jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-060-02-001%20-%20SA14-060%20PPM%20AMPLIFIER%20ASSEMBLY%20SCHEMATIC%20-%20ISS%207.jpg)
-- [1992 - MP1 - 14-060-02-001 - COMMON COM.jpg](https://wardbecksystems.github.io/WBSps.ca/Products/METERING/MP1/1992%20-%20MP1%20-%2014-060-02-001%20-%20COMMON%20COM.jpg)
+Drawing numbers read `14-060-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
+
+| Variant | Drawing numbers | Used in |
+|---|---|---|
+| SA14-060 | 14-060-02-001 (schematic) · 14-060-06-001 (component layout) | M433 |
+
+### SA14-060
+
+- [1992 - M433 - 14-060-02-001 - AMPLIFIER ASSEMBLY SCHEMATIC.jpg](https://github.com/WardBeckSystems/MODULES.METER.M433-Peak-Program-Meter/blob/HEAD/SCHEMATICS/1992%20-%20M433%20-%2014-060-02-001%20-%20AMPLIFIER%20ASSEMBLY%20SCHEMATIC.jpg) · `MODULES.METER.M433-Peak-Program-Meter`
+- [19xx - 14-060-02-001.jpg](https://github.com/WardBeckSystems/MODULES.METER.M433-Peak-Program-Meter/blob/HEAD/SCHEMATICS/19xx%20-%2014-060-02-001.jpg) · `MODULES.METER.M433-Peak-Program-Meter`
+- MP1-MP2-MP3-MP4 - P025 - B14-060-02-001 L.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- MP1-MP2-MP3-MP4 - P025 - B14-060-02-001 R.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- [1992 - M433 - 14-060-06-001 - AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.METER.M433-Peak-Program-Meter/blob/HEAD/SCHEMATICS/1992%20-%20M433%20-%2014-060-06-001%20-%20AMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg) · `MODULES.METER.M433-Peak-Program-Meter`
+- MP1-MP2-MP3-MP4 - P026 - B14-060-06-001 L.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- MP1-MP2-MP3-MP4 - P026 - B14-060-06-001 R.jpg · `RECOVERY.WBSPS-Not-Uploaded`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
