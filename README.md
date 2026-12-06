@@ -14,7 +14,7 @@ Ward-Beck Systems sub-assembly SA14-060. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-060 - AP94005`
+- [14-060 - AP94005](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-060%20-%20AP94005/)
 
 ## Variants
 
